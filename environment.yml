@@ -1,0 +1,17 @@
+name: ojibwe_corpus
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - jupyterlab
+  - numpy
+  - pandas
+  - pdfplumber
+  - pdfminer-six
+  - pypdf2
+  - pyyaml
+  - requests
+  - pip
+  - pip:
+      - xmltodict
+      - foma

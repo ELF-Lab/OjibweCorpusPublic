@@ -1,0 +1,175 @@
+<corpus lang="ciw" title="Ojibwe Texts" editor="Christopher Hammerly et al.">
+<text title="Oshkaabewis: Vol. 1.1" authors="Thomas J. Stillday" editors="Dr. Dave Gonzales">
+<section num="1" ojb_title="VOL 1 NUM 1" eng_title="VOL 1 NUM 1">
+<chapter num="1" ojb_title="Gaa-naadamaageyaan Gaa-ozhibii'ang" eng_title="Gaa-naadamaageyaan Gaa-ozhibii'ang">
+<paragraph num="1" page_ojb="49" page_eng="" text_eng="">
+<sentence num="1">
+Gii-kwiiwizensiwiyaan	|gwiiwizensiwi|	|PVTense&sol;gii+gwiiwizensiwi+VAI+Cnj+Pos+Neu+1SgSubj|
+mikwendamaan	|mikwendan|	|mikwendan+VTI+Cnj+Pos+Neu+1SgSubj+0SgObj|
+ganawaabam-agwaa	|ganawaabam-agwaa|	|ganawaabam-agwaa+?|
+ingiw	|ingiw|	|ingiw+PRONDem+NA+ProxPl|
+indinawemaaganag	|inawemaagan|	|inawemaagan+NA+ProxPl+1SgPoss|
+i'iw	|i'iw|	|i'iw+PRONDem+NI+Sg|
+isa	|isa|	|isa+PCEmph|
+ezhichigewaad	|ChCnj|	|ChCnj+izhichige+VAI+Cnj+Pos+Neu+3PlProxSubj|
+.	||	||
+</sentence>
+<sentence num="2">
+Anooj	|anooj|	|anooj+ADVQnt|
+igo	|igo|	|igo+PCEmph|
+gii-pi-izhichigewag	|izhichige|	|PVTense&sol;gii+PVDir&sol;bi+izhichige+VAI+Ind+Pos+Neu+3PlProxSubj|
+ge-izhi-mino-bimaadiziwaad	|ChCnj|	|PVTense&sol;ga+PVRel&sol;izhi+PVLex&sol;mino+ChCnj+bimaadizi+VAI+Cnj+Pos+Neu+3PlProxSubj|PVTense&sol;daa+PVRel&sol;izhi+PVLex&sol;mino+ChCnj+bimaadizi+VAI+Cnj+Pos+Neu+3PlProxSubj|PVTense&sol;ga+PVRel&sol;izhi+ChCnj+mino-bimaadizi+VAI+Cnj+Pos+Neu+3PlProxSubj|PVTense&sol;daa+PVRel&sol;izhi+ChCnj+mino-bimaadizi+VAI+Cnj+Pos+Neu+3PlProxSubj|
+.	||	||
+</sentence>
+<sentence num="3">
+Mii	|mii|	|mii+ADVPred|
+apane	|apane|	|apane+ADVTmp|
+ko	|ko|	|ko+PCAsp|
+ingiw	|ingiw|	|ingiw+PRONDem+NA+ProxPl|
+enda-ginzhizhawiziwaad	|ChCnj|	|PVLex&sol;anda+ChCnj+ginzhizhawizi+VAI+Cnj+Pos+Neu+3PlProxSubj|
+i'iw	|i'iw|	|i'iw+PRONDem+NI+Sg|
+isa	|isa|	|isa+PCEmph|
+wezhi-toowaad	|wezhi-toowaad|	|wezhi-toowaad+?|
+igo	|igo|	|igo+PCEmph|
+.	||	||
+</sentence>
+</paragraph>
+<paragraph num="2" page_ojb="49" page_eng="" text_eng="">
+<sentence num="1">
+Naaningim	|naaningim|	|naaningim+ADVTmp|
+iko	|iko|	|iko+PCAsp|
+gii-pi-odishiwewag	|odishiwe|	|PVTense&sol;gii+PVDir&sol;bi+odishiwe+VAI+Ind+Pos+Neu+3PlProxSubj|
+imaa	|imaa|	|imaa+ADVLoc|
+endaayaang	|ChCnj|endaa|	|ChCnj+daa+VAI+Cnj+Pos+Neu+ExclSubj|endaa+VAI+Cnj+Pos+Neu+ExclSubj|
+,	||	||
+waasa	|waasa|	|waasa+ADVLoc|
+wenjiiwaad	|ChCnj|	|ChCnj+onjii+VAI+Cnj+Pos+Neu+3PlProxSubj|
+.	||	||
+</sentence>
+<sentence num="2">
+Mii	|mii|	|mii+ADVPred|
+sa	|sa|	|sa+PCDisc|
+wedi	|wedi|	|wedi+?|
+wiishkonsing	|wiishkonsing|	|wiishkonsing+?|
+keyaa	|keyaa|	|keyaa+ADVLoc|
+gaa-pi-onjiiwaad	|ChCnj|	|PVTense&sol;gii+PVDir&sol;bi+ChCnj+onjii+VAI+Cnj+Pos+Neu+3PlProxSubj|
+.	||	||
+</sentence>
+<sentence num="3">
+Mii	|mii|	|mii+ADVPred|
+sa	|sa|	|sa+PCDisc|
+wedi	|wedi|	|wedi+?|
+miishigamiing	|miishigamiing|	|miishigamiing+?|
+gaa-tazhi-nitaawigiyaan	|ChCnj|	|PVTense&sol;gii+PVRel&sol;dazhi+ChCnj+nitaawigi+VAI+Cnj+Pos+Neu+1SgSubj|
+niin	|niin|	|niin+PRONPer+NA+1Sg|
+,	||	||
+omaapii	|omaapii|	|omaapii+?|
+dash	|dash|	|dash+ADVConj|
+sa	|sa|	|sa+PCDisc|
+noongom	|noongom|	|noongom+ADVTmp|
+minisootaang	|minisootaang|	|minisootaang+?|
+ingii-pi-daniz	|danizi|danizo|	|PVTense&sol;gii+PVDir&sol;bi+danizo+VAI+Ind+Pos+Neu+1SgSubj|PVTense&sol;gii+PVDir&sol;bi+danizi+VAI+Ind+Pos+Neu+1SgSubj|
+.	||	||
+</sentence>
+<sentence num="4">
+Ingoding	|ingoding|	|ingoding+ADVTmp|
+dash	|dash|	|dash+ADVConj|
+igo	|igo|	|igo+PCEmph|
+naana'idaa	|naana'idaa|	|naana'idaa+ADVTmp|
+bezhig	|bezhig|	|bezhig+NUM|
+gekaad	|gikaa|ChCnj|	|ChCnj+gikaa+VAI+Cnj+Pos+Neu+3SgProxSubj|gikaa+VAI+Pcp+Pos+Neu+3SgProxSubj+3SgProxHead|
+indi-nawemaagan	|indi-nawemaagan|	|indi-nawemaagan+?|
+gii-pi-odishiwe	|odishiwe|	|PVTense&sol;gii+PVDir&sol;bi+odishiwe+VAI+Ind+Pos+Neu+3SgProxSubj|
+,	||	||
+'bwaaziwanishinaabewid'	|'bwaaziwanishinaabewid'|	|'bwaaziwanishinaabewid'+?|
+,	||	||
+mii	|mii|	|mii+ADVPred|
+gaa-izhi-inenimag	|ChCnj|inenim|	|PVTense&sol;gii+PVRel&sol;izhi+inenim+VTA+Pcp+Pos+Neu+1SgSubj+3SgProxObj+3SgProxHead|PVTense&sol;gii+PVRel&sol;izhi+ChCnj+inenim+VTA+Cnj+Pos+Neu+1SgSubj+3SgProxObj|PVSub&sol;gaa+PVRel&sol;izhi+inenim+VTA+Cnj+Pos+Neu+1SgSubj+3SgProxObj|
+a'aw	|a'aw|	|a'aw+PRONDem+NA+ProxSg|
+akiwenziiyiban	|akiwenzii|	|akiwenzii+NA+Pret+ProxSg|
+.	||	||
+</sentence>
+<sentence num="5">
+Aapiji	|aapiji|	|aapiji+ADVDeg|
+sa	|sa|	|sa+PCDisc|
+go	|go|	|go+PCDisc|
+wawiinge	|wawiinge|	|wawiinge+ADVMan|
+gii-anishinaabewaadizi	|anishinaabewaadizi|	|PVTense&sol;gii+anishinaabewaadizi+VAI+Ind+Pos+Neu+3SgProxSubj|
+a'aw	|a'aw|	|a'aw+PRONDem+NA+ProxSg|
+.	||	||
+</sentence>
+<sentence num="6">
+Igo	|igo|	|igo+PCEmph|
+gayewiin	|gayewiin|	|gayewiin+?|
+a'aw	|a'aw|	|a'aw+PRONDem+NA+ProxSg|
+gii-nitaa-wiigwaasijiimaanike	|gii-nitaa-wiigwaasijiimaanike|	|gii-nitaa-wiigwaasijiimaanike+?|
+.	||	||
+</sentence>
+</paragraph>
+<paragraph num="3" page_ojb="49" page_eng="" text_eng="">
+<sentence num="1">
+Aa	|aa|	|aa+?|
+,	||	||
+ingoding	|ingoding|	|ingoding+ADVTmp|
+dash	|dash|	|dash+ADVConj|
+ezhi-dazhiikang	|dazhiikan|ChCnj|	|PVRel&sol;izhi+dazhiikan+VTI+Pcp+Pos+Neu+3SgProxSubj+0SgObj+0SgHead|PVRel&sol;izhi+dazhiikan+VTI+Pcp+Pos+Neu+3SgProxSubj+0SgObj+3SgProxHead|PVRel&sol;izhi+ChCnj+dazhiikan+VTI+Cnj+Pos+Neu+3SgProxSubj+0SgObj|
+i'iw	|i'iw|	|i'iw+PRONDem+NI+Sg|
+jiimaan	|jiimaan|	|jiimaan+NI+Sg|
+maa	|maa|	|maa+ADVLoc|
+sa	|sa|	|sa+PCDisc|
+biindig	|biindig|	|biindig+ADVLoc|
+imaa	|imaa|	|imaa+ADVLoc|
+agawaatechiganing	|agawaatechiganing|	|agawaatechiganing+?|
+,	||	||
+o'ow	|o'ow|	|o'ow+PRONDem+NI+Sg|
+dash	|dash|	|dash+ADVConj|
+ezhi-izhid	|ChCnj|izhi|	|PVRel&sol;izhi+ChCnj+izhi+VTA+Cnj+Pos+Neu+3SgProxSubj+1SgObj|PVRel&sol;izhi+izhi+VTA+Pcp+Pos+Neu+3SgProxSubj+1SgObj+3SgProxHead|
+,	||	||
+"	||	||
+Haa	|haa|	|haa+?|
+noozis	|noozis|	|noozis+?|
+,	||	||
+giishpin	|giishpin|	|giishpin+ADVGram|
+sa	|sa|	|sa+PCDisc|
+naa	|naa|	|naa+PCEmph|
+giin	|giin|	|giin+PRONPer+NA+2Sg|
+bi-naadamawisiwan	|naadamaw|	|PVDir&sol;bi+naadamaw+VTA+Cnj+Neg+Neu+2SgSubj+1SgObj|
+,	||	||
+gaawiin	|gaawiin|	|gaawiin+ADVNeg|
+igo	|igo|	|igo+PCEmph|
+indaa-de-giizhitaasiin	|indaa-de-giizhitaasiin|	|indaa-de-giizhitaasiin+?|
+."	||	||
+</sentence>
+</paragraph>
+<paragraph num="4" page_ojb="49" page_eng="" text_eng="">
+<sentence num="1">
+Mii	|mii|	|mii+ADVPred|
+dash	|dash|	|dash+ADVConj|
+iwapii	|iwapii|	|iwapii+?|
+azhigwa	|azhigwa|	|azhigwa+ADVTmp|
+gwayak	|gwayak|	|gwayak+ADVMan|
+imaa	|imaa|	|imaa+ADVLoc|
+gii-ni-gagwejigiken-damaan	|gii-ni-gagwejigiken-damaan|	|gii-ni-gagwejigiken-damaan+?|
+gayeniin	|gayeniin|	|gayeniin+?|
+ji-ozhitooyaan	|ozhitoon|	|PVTense&sol;ga+ozhitoon+VTI+Cnj+Pos+Neu+1SgSubj+0SgObj|PVTense&sol;daa+ozhitoon+VTI+Cnj+Pos+Neu+1SgSubj+0SgObj|
+i'iw	|i'iw|	|i'iw+PRONDem+NI+Sg|
+anishinaabe-jiimaan	|anishinaabe-jiimaan|	|anishinaabe-jiimaan+?|
+.	||	||
+</sentence>
+<sentence num="2">
+Geyaabi	|geyaabi|	|geyaabi+ADVTmp|
+dash	|dash|	|dash+ADVConj|
+noongom	|noongom|	|noongom+ADVTmp|
+endaso-niibin	|endaso-niibin|	|endaso-niibin+ADVTmp|
+indoozhitoon	|ozhitoon|	|ozhitoon+VTI+Ind+Pos+Neu+1SgSubj+0SgObj|
+i'iw	|i'iw|	|i'iw+PRONDem+NI+Sg|
+wiig-waasijiimaan	|wiig-waasijiimaan|	|wiig-waasijiimaan+?|
+ezhinikaadeg	|izhinikaade|ChCnj|	|izhinikaade+VII+Pcp+Pos+Neu+0SgSubj+0SgHead|ChCnj+izhinikaade+VII+Cnj+Pos+Neu+0SgSubj|
+.	||	||
+</sentence>
+</paragraph>
+</chapter>
+</section>
+</text>
+
+</corpus>

@@ -1,0 +1,8 @@
+corpus/
+.ipynb_checkpoints/
+*.pdf
+*.pyc
+__pycache__/
+notebooks/archive/*.att
+src/ojibwe_corpus.egg-info/
+.DS_Store

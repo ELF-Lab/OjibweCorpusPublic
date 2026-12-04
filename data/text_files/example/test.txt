@@ -1,0 +1,16 @@
+<TITLE Test>
+<SPEAKER {NAME1 Lee Obizaan Staples} {NAME2 } {AFFILIATION Aazhoomog, Mille Lacs} {BIRTHDATE 1969-12-31} {GENDER }>
+<TRANSCRIBER Chato Ombishkebines Gonzalez>
+<EDITOR Michael Migizi Sullivan Sr., John D. Nichols>
+<YEAR 2015>
+<CH 1 Gaa-onjikaamagak o'ow/Introduction>
+
+<PG 2 O>
+
+    [1] 'Wegonen dash' gaa-dazhi-gwaashkwebidood?' inendamoog igi ikwewag
+    “Daga, mazinibii’amawishin maanishtaanish!”
+    "Shke-sh giin gii-bakobiiseyan..."
+    'O'bizaan!' indizhinikaaz. 'Mii omaa' ...Gaa-zhiigwanaabikokaag -- __
+    endaashaan. Mii-ko omaa moozhag ani-naadamaageyaan imaa
+    Misi-zaaga'iganiing ishkoniganing ani-ganoodamawag a'aw
+    Anishinaabe ani-asemaaked.

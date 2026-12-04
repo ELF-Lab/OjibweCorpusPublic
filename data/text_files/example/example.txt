@@ -1,0 +1,24 @@
+<TITLE Example Title>
+<SPEAKER {NAME1 Jane Doe} {NAME2 Nimkii} {AFFILIATION Aazhomog community, Mille Lacs} {BIRTHDATE 1999-12-31} {GENDER woman}>
+<TRANSCRIBER Chato Ombishkebines Gonzalez>
+<EDITOR Michael Migizi Sullivan Sr., John D. Nichols, Susan S. Smith>
+<YEAR 2026>
+
+<CH 1 Gaa-onjikaamagak o'ow/Introduction>
+
+<PG 2 O>
+[1] Note that this chapter has the same speaker as the text overall.
+
+<PG 3 E>
+[2] Speaker attributes can be written in any order in the format {ATTRIBUTE text text text} and no attribute is mandatory. 
+Possible attributes are: NAME1, NAME2, AFFILIATION, BIRTHDATE, GENDER.
+
+
+<CH 2 The Muppet Movie>
+<SPEAKER {NAME1 Kermit the Frog} {AFFILIATION The Muppets}>
+<TRANSCRIBER Chato Ombishkebines Gonzalez, Michael Migizi Sullivan Sr.>
+
+<PG 4 O>
+[3] Note that this chapter has its own speaker.
+
+[4] Also, if there are multiple people with the same role (e.g. the list of editors above), enter their names separated by commas.
